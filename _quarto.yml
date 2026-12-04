@@ -13,9 +13,8 @@ website:
 
 format:
   html:
-    theme:
-      - darkly
-     mainfont: "Kurale"
+    theme: darkly
+    mainfont: "Kurale"
     toc: true
 
 editor: visual
