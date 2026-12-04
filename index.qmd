@@ -1,0 +1,14 @@
+---
+title: "TheBestWebSiteEver"
+---
+
+~~Здесь что-то должно быть, но я слишком много ленился.~~
+
+```{r}
+1 + 1 = 3 
+```
+
+Больше значит лучше.
+
+*Sicine me patriis avectam, perfide, ab aris,\
+perfide, deserto liquisti in litore, Theseu?*
